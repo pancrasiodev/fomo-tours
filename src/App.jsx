@@ -15,6 +15,7 @@ import LocationPage from './pages/LocationPage';
 import PrivacyPolicyPage from './pages/Legal/PrivacyPolicyPage';
 import TermsPage from './pages/Legal/TermsPage';
 import ReturnPolicyPage from './pages/Legal/ReturnPolicyPage';
+import ShippingPolicyPage from './pages/Legal/ShippingPolicyPage';
 import Navbar from './components/Layout/Navbar';
 import Footer from './components/Layout/Footer';
 import WhatsAppChat from './components/Layout/WhatsAppChat';
@@ -333,6 +334,8 @@ export default function App() {
         <Route path="/terms" element={<PageShell><TermsPage /></PageShell>} />
         <Route path="/return-policy" element={<PageShell><ReturnPolicyPage /></PageShell>} />
         <Route path="/refund-policy" element={<Navigate to="/return-policy" replace />} />
+        <Route path="/shipping-policy" element={<PageShell><ShippingPolicyPage /></PageShell>} />
+        <Route path="/delivery-policy" element={<Navigate to="/shipping-policy" replace />} />
 
         {/* Admin & Studio Analytics */}
         <Route path="/admin" element={<AdminLogin />} />

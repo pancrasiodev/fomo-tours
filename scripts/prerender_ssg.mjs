@@ -40,6 +40,7 @@ const CORE_ROUTES = [
   '/about',
   '/contact',
   '/return-policy',
+  '/shipping-policy',
   '/buy-cake-online-in-nairobi',
   '/bento-cakes',
   '/birthday-cakes-nairobi',

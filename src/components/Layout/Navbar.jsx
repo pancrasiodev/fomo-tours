@@ -77,6 +77,7 @@ export default function Navbar() {
     location.pathname.startsWith('/blog') ||
     location.pathname.startsWith('/journal') ||
     location.pathname === '/return-policy' ||
+    location.pathname === '/shipping-policy' ||
     location.pathname === '/privacy' ||
     location.pathname === '/terms';
 
