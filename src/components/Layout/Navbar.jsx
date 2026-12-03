@@ -75,7 +75,10 @@ export default function Navbar() {
 
   const needsSolidHeader =
     location.pathname.startsWith('/blog') ||
-    location.pathname.startsWith('/journal');
+    location.pathname.startsWith('/journal') ||
+    location.pathname === '/return-policy' ||
+    location.pathname === '/privacy' ||
+    location.pathname === '/terms';
 
   return (
     <>

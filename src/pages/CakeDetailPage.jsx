@@ -138,7 +138,8 @@ export default function CakeDetailPage({ forcedCakeId }) {
         hasMerchantReturnPolicy: {
           '@type': 'MerchantReturnPolicy',
           applicableCountry: 'KE',
-          returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted'
+          returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+          merchantReturnLink: 'https://lanycakes.co.ke/return-policy'
         },
         seller: {
           '@type': 'Bakery',

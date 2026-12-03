@@ -83,6 +83,8 @@ export default function Footer() {
                 <li><Link to="/custom-order">Custom Orders</Link></li>
                 <li><Link to="/blog">Cake Blog &amp; Guides</Link></li>
                 <li><Link to="/contact">Studio Pickup</Link></li>
+                <li><Link to="/return-policy">Return &amp; Refund Policy</Link></li>
+                <li><Link to="/terms">Terms &amp; Privacy</Link></li>
               </ul>
             </div>
 

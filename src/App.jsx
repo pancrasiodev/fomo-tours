@@ -14,6 +14,7 @@ import ContactPage from './pages/ContactPage';
 import LocationPage from './pages/LocationPage';
 import PrivacyPolicyPage from './pages/Legal/PrivacyPolicyPage';
 import TermsPage from './pages/Legal/TermsPage';
+import ReturnPolicyPage from './pages/Legal/ReturnPolicyPage';
 import Navbar from './components/Layout/Navbar';
 import Footer from './components/Layout/Footer';
 import WhatsAppChat from './components/Layout/WhatsAppChat';
@@ -286,6 +287,9 @@ export default function App() {
         <Route path="/cake-recipes-and-snack-recipes" element={<PageShell><RecipesPage /></PageShell>} />
         <Route path="/blog" element={<PageShell><JournalPage /></PageShell>} />
         <Route path="/blog/:slug" element={<PageShell><JournalPage /></PageShell>} />
+        <Route path="/birthday-cake-prices-in-kenya" element={<Navigate to="/blog/birthday-cake-prices-in-kenya" replace />} />
+        <Route path="/cake-flavours-trending-and-classic-choices-everyone-loves" element={<Navigate to="/blog/cake-flavours-trending-and-classic-choices-everyone-loves" replace />} />
+        <Route path="/types-of-cakes" element={<Navigate to="/blog/types-of-cakes" replace />} />
 
         {/* About Us & Aliases */}
         <Route path="/about" element={<PageShell><AboutPage /></PageShell>} />
@@ -327,6 +331,8 @@ export default function App() {
         {/* Legal */}
         <Route path="/privacy" element={<PageShell><PrivacyPolicyPage /></PageShell>} />
         <Route path="/terms" element={<PageShell><TermsPage /></PageShell>} />
+        <Route path="/return-policy" element={<PageShell><ReturnPolicyPage /></PageShell>} />
+        <Route path="/refund-policy" element={<Navigate to="/return-policy" replace />} />
 
         {/* Admin & Studio Analytics */}
         <Route path="/admin" element={<AdminLogin />} />
