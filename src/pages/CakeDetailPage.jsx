@@ -11,6 +11,7 @@ import {
 } from '../data/cakesData';
 import { addToCart } from '../utils/cartStore';
 import { API_BASE } from '../config/api';
+import { triggerGoogleCustomerReviewsOptIn } from '../utils/googleCustomerReviews';
 import PreFooterCta from '../components/Home/PreFooterCta';
 import './CakeDetailPage.css';
 
@@ -566,6 +567,11 @@ export default function CakeDetailPage({ forcedCakeId }) {
       const data = await res.json();
       if (data.success) {
         setQuoteSuccess(data.quoteRef);
+        triggerGoogleCustomerReviewsOptIn({
+          orderId: data.quoteRef,
+          email: quoteForm.email,
+          estimatedDeliveryDate: quoteForm.eventDate || deliveryDate,
+        });
       } else {
         alert(data.error || 'Failed to submit quote request. Please try via WhatsApp.');
       }

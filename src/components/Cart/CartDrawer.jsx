@@ -8,6 +8,7 @@ import { Link } from 'react-router-dom';
 import { useCart } from '../../utils/cartStore';
 import { DELIVERY_ZONES, DELIVERY_SLOTS, BUSINESS_INFO } from '../../data/cakesData';
 import { API_BASE } from '../../config/api';
+import { triggerGoogleCustomerReviewsOptIn } from '../../utils/googleCustomerReviews';
 import './CartDrawer.css';
 
 export default function CartDrawer({ isOpen, onClose }) {
@@ -172,8 +173,15 @@ export default function CartDrawer({ isOpen, onClose }) {
         paymentStatus: 'pending_followup',
         customerName: customerName.trim(),
         phone: phone.trim(),
+        email: email.trim(),
         deliveryDate,
         deliverySlot
+      });
+
+      triggerGoogleCustomerReviewsOptIn({
+        orderId: data.orderRef,
+        email: email.trim(),
+        estimatedDeliveryDate: deliveryDate,
       });
 
       // Clear the local cart
